@@ -91,9 +91,9 @@ AI-Impact-on-Jobs-2030/
 
 If you have any questions or suggestions, feel free to connect.
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourusername
-- Email: your.email@example.com
+- GitHub: https://github.com/Zain-Khan-AI
+- LinkedIn: https://linkedin.com/in/m-zain-khan-2555913a9/
+- Email: m.zainkhan311@gmail.com
 
 ---
 
